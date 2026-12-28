@@ -1,10 +1,20 @@
-# ZF Student Friendly Help
+# ZF – Student Friendly Help
 
-[Download the Android pilot APK](https://github.com/zulkaifakbar6-mrzf/ZF-Student-Friendly-Help/releases/latest/download/ZF-Students.apk) · [Release notes and checksum](https://github.com/zulkaifakbar6-mrzf/ZF-Student-Friendly-Help/releases/latest)
+Android class portal for enrolled students. The public download does not enrol you or contain a class code. Get the code privately from your class administrator.
 
-1. Use Android 7 or newer with a current Android System WebView. Verify the source and SHA256SUMS.txt first. If Android asks, allow this browser to install this download only, then disable that permission. Stop if a security warning blocks the app.
-2. Open Connect class. Enter the class code shared privately by your class lead.
-3. Choose New Student? Register. Enter your university roll, WhatsApp number and a unique password twice. Wait for approval. Sign in with roll and password.
-4. Find your course in Subjects. Search by topic or date. Share only study materials you have permission to distribute. The owner and class representatives from either shift may inspect pending files. Approved resources appear in the contributor’s shift.
+## Install or update
 
-Anyone can download this package. Only approved members have class access. The class owner sees registration contacts. Supabase hosts account records and private class files. Contact the class lead privately for corrections or removal requests. Never post credentials, class codes or personal information in public issues.
+1. Open **Releases** and choose the latest Students APK. For v2.4 choose **ZF-Students-2.4.apk**. GitHub's source archives contain the publication documents.
+2. Android 7 or newer is required. Open the downloaded file. If prompted, allow installation only for the trusted download source and turn that permission off afterwards. Keep device protection enabled.
+3. Existing users should see **Update**. If installation conflicts, keep your existing data and contact the class administrator. Do not uninstall to fix a conflict.
+4. On a new phone, connect with your class code. Register with your university roll number and registered WhatsApp number, then wait for verification. Returning students can sign in directly.
+
+## Use the app
+
+- Tap a notice to read the full text. Mark as Read clears ordinary notices for your account. Important notices remain until removed. Open the app to check updates.
+- Find shared files under Subjects. Submit files to the correct subject and category. Approved materials are shared across shifts.
+- Under Discussions swipe the subject list to find General Discussion when enabled. Messages are public within the class. Approval and daily limits may apply.
+- Profile picture is optional. Choose JPG, PNG or WebP up to 200,000 bytes in Profile. Use Remove photo to clear it.
+- For a forgotten password, use Forgot password, enter your roll and registered number, and contact the class administrator privately. Choose I have a code and enter the code and new password within 15 minutes.
+
+Read [Privacy](PRIVACY.md) before registering. Do not post any student details or credentials on GitHub.
